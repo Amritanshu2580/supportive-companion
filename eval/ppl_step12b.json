@@ -1,0 +1,18 @@
+{
+ "ed": {
+  "examples": 800,
+  "reply_tokens": 13724,
+  "finetuned_loss": 2.203936575453471,
+  "finetuned_ppl": 9.060611166524174,
+  "base_loss": 6.087145127974943,
+  "base_ppl": 440.16300665461534
+ },
+ "esc": {
+  "examples": 800,
+  "reply_tokens": 21154,
+  "finetuned_loss": 2.446489137727258,
+  "finetuned_ppl": 11.54773296628749,
+  "base_loss": 4.716240455041008,
+  "base_ppl": 111.74734278950645
+ }
+}
